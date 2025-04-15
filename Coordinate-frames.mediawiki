@@ -1,1 +1,16 @@
 This code is based on the section 2 (source reconstruction) of the MEEG analysis code, which uses our different coordinate frames. Although, as the anatomy is based on a template on MNI space, three of the coordinate systems are identical (see below), the code here also considers all four coordinate systems are different. This will, firstly, allow for a direct sharing of functions and scripts between the MEEG analysis repository and this one, and, secondly, keep the door open for the use of different, not MNI-based, template anatomies.
+
+All four coordinate systems are RAS (right-anterior-superior), meaning that:
+* The first coordinate is lateral, increasing towards the right.
+* The second coordinate is antero-posterior, increasing towards the front (anterior direction).
+* The third (and last) coordinate is inferio-superior (axial), increasing towards the up (superior) direction.
+
+Nevertheless, the coordinate systems differ in where the origin the coordinates is, and how "lateral", "anterior" and "superior" axes' directions are defined.
+
+== Native coordinate system ==
+
+This is the original coordinate system of the image, and depends solely on the configuration defined by the technician when acquiring the image. Usually the origin of coordinated is located around the center of the head, and the axes are defined roughly towards the RAS directions.
+
+To facilitate the combination of the outputs of the processing pipeline (tissue probability maps, masks, surfaces, and source models), everything in the [[anatomy file|The anatomy file]] is stored in native coordinates, although sometimes the image is temporary transformed into other coordinates systems for specific analyses.
+
+== AC-PC coordinate system ==
