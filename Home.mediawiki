@@ -19,13 +19,17 @@ The output of all the subsequent steps is stored in the template folder.
 <em>Main article: [[Generation of the binary tissue masks|Generation of the binary tissue masks]]</em>
 
 This code uses the MRI-like object generated in step 1 and generates binary masks for the different tissues of interest:
-* ''brain'', the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the inner-skull boundary in the 3-layer BEM model.
-* ''skull'', the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the outter-skull boundary in the 3-layer BEM model.
-* ''scalp'', the union of all tissues in the TPM. The outer boundary of this mask defines the scalp boundary in the 3-layer BEM model.
+* ''brain'', the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the ''inner skull'' boundary in the 3-layer BEM model.
+* ''skull'', the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the ''outter skull'' boundary in the 3-layer BEM model.
+* ''scalp'', the union of all tissues in the TPM. The outer boundary of this mask defines the ''scalp'' boundary in the 3-layer BEM model.
 
 The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the [[The-anatomy-file|<em>anatomy</em> file]] with labels "Brain SPM", "Skull SPM" and "Scalp".
 
 == Generation of the boundary surface meshes and adaptation of the source model (s4) ==
+
+Once the binary masks are generated, it is possible to use them to generate surface meshes demarcating thei boundaries between tissues. These meshes can then be used to solve a BEM forward model (see step 5 below), tipically with 1 (namely single-shell), 3, or 4 homogeneous compartments.
+
+For the creation of the lead field template at hand, we use a 3-layer BEM, with compartments brain (bounded by the dura, or ''inner skull'' surface), skull (the cranium, from the dural surface to the cranium-soft tissue interface, or ''outer skull'' surface), and scalp (the soft tissue external to the cranium, bounded by the skin-air interface, or ''scalp'' surface). It is easy to observe that these three surfaces are the boundaries of the three binary tissue masks defined in the previous step.
 
 == Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
 
