@@ -26,5 +26,11 @@ The binary masks are generated from the tissue probability maps and the (pseudo-
 
 == Generation of the boundary surface meshes and adaptation of the source model (s4) ==
 
+== Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
+
+== Realignment of the electrode defition and the head model (s6) ==
+
+== Calculation of the total forward solution (lead field) (s7) ==
+
 == References ==
 <references />
