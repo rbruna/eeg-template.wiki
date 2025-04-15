@@ -11,6 +11,6 @@ Nevertheless, the coordinate systems differ in where the origin the coordinates 
 
 This is the original coordinate system of the image, and depends solely on the configuration defined by the technician when acquiring the image. Usually the origin of coordinated is located around the center of the head, and the axes are defined roughly towards the RAS directions.
 
-To facilitate the combination of the outputs of the processing pipeline (tissue probability maps, masks, surfaces, and source models), everything in the [[The anatomy file|''anatomy'' file]] is stored in native coordinates, although sometimes the image is temporary transformed into other coordinates systems for specific analyses.
+To facilitate the combination of the outputs of the processing pipeline (tissue probability maps, masks, surfaces, and source models), everything in the [[The anatomy file|<em>anatomy</em> file]] is stored in native coordinates, although sometimes the image is temporary transformed into other coordinates systems for specific analyses.
 
 == AC-PC coordinate system ==
