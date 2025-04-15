@@ -5,10 +5,22 @@ __TOC__
 
 == General considerations ==
 
-xx
+This repository includes a folder for the code (<code>script/</code>) and a folder for the template data (<code>template/</code>, which serves a similar purpose to the <code>data/</code> folder in the MEEG preprocessing repository).
 
-== Manual revision of artifacts (s2) ==
+The EEG template generation is based on the New York Head ([[ICBM-NY|https://www.parralab.org/nyhead/]], see <ref>Huang, Parra & Haufe 2016 NeuroImage 140:150 [[https://doi.org/10.1016/j.neuroimage.2015.12.019]]</ref>), a tissue probability map (TPM) based on the ICBM 152 template, but extender to cover the jaw and neck. The TPM is provided in NIfTI format (<code>template/tpm/MARS_TPM.nii.gz</code>) compatible with [[SPM12|https://www.fil.ion.ucl.ac.uk/spm/software/spm12/]].
 
-xx
+This TPM is used to generate a three-layer (using the inner skull, outer skull, and scalp as boundaries) head model. This head model is combined with a MNI-based source model and a standard or custom electrode definition (sensor model). The head model, source model, and sensor model are combined into the templat elead field using a symmetric BEM by means of [[OpenMEEG|https://openmeeg.github.io/]] sorftware <ref>Gramfort, Papadopoulo, Olivi & Clerc 2010 BioMedical Engineering OnLine 45:9 [[https://doi.org/10.1186/1475-925X-9-45]]</ref>.
 
+The output of all the subsequent steps is stored in the template folder.
 
+== Generation of the MRI-like file (s1) ==
+
+== Generation of the binary tissue masks (s3) ==
+
+This code uses the MRI-like object generated in s1 and generates binary masks for the different tissues of interest:
+* ''brain'', the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the inner-skull boundary in the 3-layer BEM model.
+* ''skull'', the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the outter-skull boundary in the 3-layer BEM model.
+* ''scalp'', the union of all tissues in the TPM. The outer boundary of this mask defines the scalp boundary in the 3-layer BEM model.
+
+== References ==
+<references />
