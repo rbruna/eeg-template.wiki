@@ -42,4 +42,15 @@ The transformation matrix between voxel coordinate and MNI coordinates is stored
 
 == Neuromag coordinate system ==
 
-XXX
+The Neuromag coordinate system does not refer to the brain anatomy, but to the external head anatomy. As it does not require information about the inside of the head, it useful to realign anatomical information with real-time patient information, as for example during transcranial magnetic estimution, or to record the position of the electrodes during an EEG session.
+
+The coordinate system is based in three (or ideally four) landmarks (fiducial points):
+* The ''[https://en.wikipedia.org/wiki/Nasion nasion]]'', located in the union of the nasal bones and the frontal bone.
+* The ''left and right preauricular points'', located at each side of the head, in the ear, just above each tragus.
+* Optionally, the ''[https://en.wikipedia.org/wiki/External_occipital_protuberance inion]'', located in the occipital protuberance.
+
+These three landmarks are stored in the <code>landmark.nm</code> field in the [[The anatomy file|<em>anatomy</em> file]], as <code>nas</code> (nasion), <code>lpa</code> (left preauricular point), <code>rpa</code> (right preauricular point), and, optionally, <code>ini</code> (inion). The position of the landmarks is stored in units of voxeles.
+
+The first three points (nasion and both preuricular points) allow for the definition of a 3D coordinate system, where the lateral axis is defined as the line joining the two preauricular points (increasing towards the right), the antero-posterior axis is defined as the direction that goes through the nasion, and intersect the lateral axis perpendicularly (increasing towards the front), and the inferio-superior axis is perpendicular to these two other axes (and increasing towards the top).
+
+The transformation matrix between voxel coordinate and Neuromag coordinates built using this approach is stored as a the <code>vox2nm</code> (voxels to Neuromag) transformation in the <code>transformation</code> field of the [[The anatomy file|<em>anatomy file</em>]].
