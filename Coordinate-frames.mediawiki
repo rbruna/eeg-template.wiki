@@ -24,7 +24,7 @@ The coordinate system is based in three landmarks (fiducial points):
 * The ''[https://en.wikipedia.org/wiki/Posterior_commissure posterior commissure]'' (PC), a white matter tract connecting the two hemispheres on the top of the cerebral aqueduct.
 * A point located in the inter-hemispheric space, and superior to AC and PC.
 
-These three landmarks are stored in the <code>landmark.acpc<field> in the [[The anatomy file|anatomy file]], as <code>ac</code> (anterior comiissure), <code>pc</code> (posterior commissure), and <code>xzpoint</code> (inter-hemispheric point). The position of the landmarks is stored in units of voxeles.
+These three landmarks are stored in the <code>landmark.acpc</code> field in the [[The anatomy file|<em>anatomy</em> file]], as <code>ac</code> (anterior comiissure), <code>pc</code> (posterior commissure), and <code>xzpoint</code> (inter-hemispheric point). The position of the landmarks is stored in units of voxeles.
 
 These three points allow for the definition of a 3D coordinate system, where the origin is located at the AC, the antero-posterior direction goes though the AC and the PC (increasing towards the front, as it is a RAS coordinate system), the inferio-superior direction goes through the inter-hemispheric line (utilizing the inter-hemispheric point and increasing towards the top), and the lateral axis is perpendicular to these two other axes (and increasing towards the right).
 
