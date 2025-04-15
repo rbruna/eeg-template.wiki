@@ -4,7 +4,7 @@ The name of the anatomy file contains information about the anatomy (ICBM-NY), w
 
 The structure of the first (partial) file in the <code>template/anatomy/</code> folder is as follows:
 * <code>subject</code>: String containing the anatomy identifier.
-* <code>mri</code>: A FieldTrip MRI structure object, containing the anatomy, the tissue probability maps, and the generated masks.
+* <code>mri</code>: A FieldTrip MRI structure, containing the anatomy, the tissue probability maps, and the generated masks.
 * <code>landmark</code>: A structure containing the anatomical landmarks (fiducial points) for the AC-PC and Neuromag [[coordinate frames]].
 * <code>transform</code>: A set of transformation matrices to convert between [[coordinate frames]].
 * <code>mesh</code>: A set of FieldTrip surface meshes containing the three boundaries of the BEM model. This field is added in step 4a.
