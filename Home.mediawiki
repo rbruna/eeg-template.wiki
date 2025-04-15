@@ -16,7 +16,7 @@ The output of all the subsequent steps is stored in the template folder.
 == Generation of the MRI-like file (s1) ==
 
 == Generation of the binary tissue masks (s3) ==
-<em>Main article: [[Generation of the binary tissue masks|Generation of the binary tissue masks]]</em>
+<em>Main article: [[Generation of the binary tissue masks]]</em>
 
 This code uses the MRI-like object generated in step 1 and generates binary masks for the different tissues of interest:
 * ''brain'', the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the ''inner skull'' boundary in the 3-layer BEM model.
@@ -29,13 +29,29 @@ The binary masks are generated from the tissue probability maps and the (pseudo-
 
 Once the binary masks are generated, it is possible to use them to generate surface meshes demarcating thei boundaries between tissues. These meshes can then be used to solve a BEM forward model (see step 5 below), tipically with 1 (namely single-shell), 3, or 4 homogeneous compartments.
 
+=== Definition of the boundary surfaces ===
+<em>Main article: [[Definition of the boundary surfaces]]</em>
+
 For the creation of the template EEG lead field at hand, we use a 3-layer BEM, with compartments brain (bounded by the dura, or ''inner skull'' surface), skull (the cranium, from the dural surface to the cranium-soft tissue interface, or ''outer skull'' surface), and scalp (the soft tissue external to the cranium, bounded by the skin-air interface, or ''scalp'' surface). It is easy to observe that these three surfaces are the boundaries of the three binary tissue masks defined in the previous step.
+
+XX
+
+=== Adaptation of the source model ===
+<em>Main article: [[Adaptation of the source model]]</em>
+
+XX
 
 == Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
 
+XX
+
 == Realignment of the electrode definition and the head model (s6) ==
 
+XX
+
 == Calculation of the total forward solution (lead field) (s7) ==
+
+XX
 
 == References ==
 <references />
