@@ -16,6 +16,7 @@ The output of all the subsequent steps is stored in the template folder.
 == Generation of the MRI-like file (s1) ==
 
 == Generation of the binary tissue masks (s3) ==
+<em>Main article: [[Generation of the binary tissue masks|Generation of the binary tissue masks]]</em>
 
 This code uses the MRI-like object generated in step 1 and generates binary masks for the different tissues of interest:
 * ''brain'', the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the inner-skull boundary in the 3-layer BEM model.
