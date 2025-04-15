@@ -25,7 +25,7 @@ This code uses the MRI-like object generated in step 1 and generates binary mask
 
 The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the [[The-anatomy-file|<em>anatomy</em> file]] with labels "Brain SPM", "Skull SPM" and "Scalp".
 
-== Generation of the boundary surface meshes and adaptation of the source model (s4) ==
+== Definition of the boundary surfaces and adaptation of the source model (s4) ==
 
 Once the binary masks are generated, it is possible to use them to generate surface meshes demarcating thei boundaries between tissues. These meshes can then be used to solve a BEM forward model (see step 5 below), tipically with 1 (namely single-shell), 3, or 4 homogeneous compartments.
 
