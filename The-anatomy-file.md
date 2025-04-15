@@ -1,0 +1,1 @@
+The anatomy files, stored in <code>template/anatomy/</code>, contain all the anatomical information of the template used: pseudo-anatomy, transformation between coordinates systems, tissue probability maps, tissue masks, and boundary meshes. The file format is identical to that of the anatomy files in the MEEG analysis pipeline.
