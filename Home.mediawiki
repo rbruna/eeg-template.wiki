@@ -22,5 +22,9 @@ This code uses the MRI-like object generated in s1 and generates binary masks fo
 * ''skull'', the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the outter-skull boundary in the 3-layer BEM model.
 * ''scalp'', the union of all tissues in the TPM. The outer boundary of this mask defines the scalp boundary in the 3-layer BEM model.
 
+The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the anatomical file under the labels "Brain SPM", "Skull SPM" and "Scalp".
+
+== Generation of the boundary surface meshes and adaptation of the source model (s4) ==
+
 == References ==
 <references />
