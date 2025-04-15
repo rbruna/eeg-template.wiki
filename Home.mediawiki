@@ -13,7 +13,7 @@ This TPM is used to generate a three-layer (using the inner skull, outer skull, 
 
 The output of all the subsequent steps is stored in the template folder.
 
-== Generation of the MRI-like file (s1) ==
+== Generation of the anatomy (MRI-like) file (s1) ==
 
 == Generation of the binary tissue masks (s3) ==
 <em>Main article: [[Generation of the binary tissue masks]]</em>
