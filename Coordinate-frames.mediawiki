@@ -45,7 +45,7 @@ The transformation matrix between voxel coordinate and MNI coordinates is stored
 The Neuromag coordinate system does not refer to the brain anatomy, but to the external head anatomy. As it does not require information about the inside of the head, it useful to realign anatomical information with real-time patient information, as for example during transcranial magnetic estimution, or to record the position of the electrodes during an EEG session.
 
 The coordinate system is based in three (or ideally four) landmarks (fiducial points):
-* The ''[https://en.wikipedia.org/wiki/Nasion nasion]]'', located in the union of the nasal bones and the frontal bone.
+* The ''[https://en.wikipedia.org/wiki/Nasion nasion]'', located in the union of the nasal bones and the frontal bone.
 * The ''left and right preauricular points'', located at each side of the head, in the ear, just above each tragus.
 * Optionally, the ''[https://en.wikipedia.org/wiki/External_occipital_protuberance inion]'', located in the occipital protuberance.
 
