@@ -7,6 +7,8 @@ All four coordinate systems are RAS (right-anterior-superior), meaning that:
 
 Nevertheless, the coordinate systems differ in where the origin the coordinates is, and how "lateral", "anterior" and "superior" axes' directions are defined.
 
+For a more complete revision of different coordinate systems used in neuroimage and neurophysiology, please refer to [https://www.fieldtriptoolbox.org/faq/source/coordsys/ FieldTrip documentation].
+
 == Native coordinate system ==
 
 This is the original coordinate system of the image, and depends solely on the configuration defined by the technician when acquiring the image. Usually the origin of coordinated is located around the center of the head, and the axes are defined roughly towards the RAS directions.
