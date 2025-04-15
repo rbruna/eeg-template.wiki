@@ -11,6 +11,8 @@ Nevertheless, the coordinate systems differ in where the origin the coordinates 
 
 This is the original coordinate system of the image, and depends solely on the configuration defined by the technician when acquiring the image. Usually the origin of coordinated is located around the center of the head, and the axes are defined roughly towards the RAS directions.
 
+The transformation matrix between voxel coordinate and native coordinates (sometimes called "real world coordinates") are stored in the <code>transform</code> field of the FieldTrip's MRI object, as well as a the <code>vox2nat</code> (voxel to native) transformation in the <code>transformation</code> field of the [[The anatomy file|<em>anatomy file</em>]].
+
 To facilitate the combination of the outputs of the processing pipeline (tissue probability maps, masks, surfaces, and source models), everything in the [[The anatomy file|<em>anatomy</em> file]] is stored in native coordinates, although sometimes the image is temporary transformed into other coordinates systems for specific analyses.
 
 == AC-PC coordinate system ==
