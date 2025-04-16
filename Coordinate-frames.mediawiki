@@ -36,7 +36,7 @@ One of the advantages of this coordinate system is that is is similar to the MNI
 
 == MNI coordinate system ==
 
-The MNI coordinate system is defined in a similar fashion to the AC-PC coordinate system (origin in AC, antero-posterior axis passing through PC, inferio-superior axis going through the inter-hemispheric space), but includes a 9-degrees-of-freedom affine transformation, which escales the anatomy to closely match the MNI template (the ICBM-NY template, in our case). This transformation does not keep the distance (because of the scaling), but allows the identification of similar anatomical points between individuals (by utilizing MNI coordinates).
+The MNI coordinate system is defined in a similar fashion to the AC-PC coordinate system (origin in AC, antero-posterior axis passing through PC, inferio-superior axis going through the inter-hemispheric space), but includes a 12-degrees-of-freedom affine transformation, which escales the anatomy to closely match the MNI template (the ICBM-NY template, in our case). This transformation does not keep the distance (because of the scaling), but allows the identification of similar anatomical points between individuals (by utilizing MNI coordinates).
 
 When using a real MRI volume, the transformation matrix between native space and MNI space is calculated in step 2, by applying the ''unified segmentation'' algorithm in SPM12, and used as starting point to assign tissue probabilities to the voxels in the volume. When using a template in MNI as starting point (the ICBM-NY, in our case), the original volume is in MNI coordinates, and the transformation matrix is the identity.
 
