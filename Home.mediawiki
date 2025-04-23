@@ -44,7 +44,9 @@ XX
 === Adaptation of the source model ===
 <em>Main article: [[Adaptation of the source model]]</em>
 
-XX
+Although it is possible to generate a source model ex profeso for the BEM head model defined in the previous step, in this code we opted to use a standard source grid defined in MNI space. We provide two grids, which are defined in detail in the main article, but briefly, consist of i) one volumetric grid, with 2459 sources organized an homogeneous grid with a spacing of 1 cm, and named C3N-10mm, and ii) a surface grid, generated from the FreeSurfer segmentation of the MNI single subject brain, with 8000 sources per hemisphere, and named MNI-surface. Both source models are located in <code>template/grid/</code>.
+
+In this step, the selected source model is transformed from MNI space into template space using the corresponding transformation matrix in the [[The anatomy file|<em>anatomy</em> file]] (<code>mni2nat</code>, see [[coordinate frames]]), and the new <em>anatomy</em> file is stored in <code>template/headmodel</code>, adding the source model to the template name (for example, "ICBM-NY_C3N-10mm" for the volumetric source model). The combination of the head model and source model is saved as a new file to allow the reuse of the BEM model defined in the previous step with different source models.
 
 == Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
 
