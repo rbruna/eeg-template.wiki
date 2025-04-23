@@ -14,6 +14,11 @@ This TPM is used to generate a three-layer (using the inner skull, outer skull, 
 The output of all the subsequent steps is stored in the template folder.
 
 == Generation of the anatomy (MRI-like) file (s1) ==
+<em>Main article: [[Generation of the anatomy]]</em>
+
+This code creates an MRI-like object similar to that used for the source reconstruction section in the MEEG analysis code. As the template head used here has no associated anatomy (only the tissue probability map is provided), a pseudo-MRI (what we call MRI-like) image is created, using the T1 MRI provided with ICBM152 (MNI template) for the upper part of the head, and a dummy anatomy generated from the different tissues (namely the probability of a voxel being part of the scalp plus the probability of it being part of the skull) to generate a FieldTrip MRI structure.
+
+This MRI structure is combined with the tissue probability maps of the template, the position of the anatomical landmarks, and the transformation matrices (see [[coordinate frames]]), to build the [[The anatomy file|<em>anatomy</em> file]], which is stored in <code>template/anatomy</code> under the name "ICBM-NY".
 
 == Generation of the binary tissue masks (s3) ==
 <em>Main article: [[Generation of the binary tissue masks]]</em>
@@ -23,7 +28,7 @@ This code uses the MRI-like object generated in step 1 and generates binary mask
 * ''skull'', the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the ''outter skull'' boundary in the 3-layer BEM model.
 * ''scalp'', the union of all tissues in the TPM. The outer boundary of this mask defines the ''scalp'' boundary in the 3-layer BEM model.
 
-The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the [[The-anatomy-file|<em>anatomy</em> file]] with labels "Brain SPM", "Skull SPM" and "Scalp".
+The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the [[The anatomy file|<em>anatomy</em> file]] with labels "Brain SPM", "Skull SPM" and "Scalp".
 
 == Definition of the boundary surfaces and adaptation of the source model (s4) ==
 
