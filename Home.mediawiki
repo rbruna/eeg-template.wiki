@@ -18,7 +18,7 @@ The output of all the subsequent steps is stored in the template folder.
 
 This code creates an MRI-like object similar to that used for the source reconstruction section in the MEEG analysis code. As the template head used here has no associated anatomy (only the tissue probability map is provided), a pseudo-MRI (what we call MRI-like) image is created, using the T1-weighted MRI provided with the ICBM 152 template for the upper part of the head, and a dummy anatomy generated from the different tissues (namely the probability of a voxel being part of the scalp plus the probability of it being part of the skull) to generate a FieldTrip MRI structure.
 
-This MRI structure is combined with the tissue probability maps of the template, the position of the anatomical landmarks, and the transformation matrices (see [[coordinate frames]]), to build the [[The anatomy file|<em>anatomy</em> file]], which is stored in <code>template/anatomy</code> under the name "ICBM-NY".
+This MRI structure is combined with the tissue probability maps of the template, the position of the anatomical landmarks, and the transformation matrices (see [[coordinate frames]]), to build the [[The anatomy file|<em>anatomy</em> file]], which is stored in <code>template/anatomy</code> under the name <code>ICBM-NY</code>.
 
 == Generation of the binary tissue masks (s3) ==
 <em>Main article: [[Generation of the binary tissue masks]]</em>
@@ -44,9 +44,9 @@ XX
 === Adaptation of the source model ===
 <em>Main article: [[Adaptation of the source model]]</em>
 
-Although it is possible to generate a source model ex profeso for the BEM head model defined in the previous step, in this code we opted to use a standard source grid defined in MNI space. We provide two grids, which are defined in detail in the main article, but briefly, consist of i) one volumetric grid, with 2459 sources organized an homogeneous grid with a spacing of 1 cm, and named C3N-10mm, and ii) a surface grid, generated from the FreeSurfer segmentation of the MNI single subject brain, with 8000 sources per hemisphere, and named MNI-surface. Both source models are located in <code>template/grid/</code>.
+Although it is possible to generate a source model ex profeso for the BEM head model defined in the previous step, in this code we opted to use a standard source grid defined in MNI space. We provide two grids, which are defined in detail in the main article, but briefly, consist of i) one volumetric grid, with 2459 sources organized an homogeneous grid with a spacing of 1 cm, and named <code>C3N-10mm</code>, and ii) a surface grid, generated from the FreeSurfer segmentation of the MNI single subject brain, with 8000 sources per hemisphere, and named <code>MNI-surface</code>. Both source models are located in <code>template/grid/</code>.
 
-In this step, the selected source model is transformed from MNI space into template space using the corresponding transformation matrix in the [[The anatomy file|<em>anatomy</em> file]] (<code>mni2nat</code>, see [[coordinate frames]]), and the new <em>anatomy</em> file is stored in <code>template/headmodel</code>, adding the source model to the template name (for example, "ICBM-NY_C3N-10mm" for the volumetric source model). The combination of the head model and source model is saved as a new file to allow the reuse of the BEM model defined in the previous step with different source models.
+In this step, the selected source model is transformed from MNI space into template space using the corresponding transformation matrix in the [[The anatomy file|<em>anatomy</em> file]] (<code>mni2nat</code>, see [[coordinate frames]]), and the new ''anatomy'' file is stored in <code>template/headmodel</code>, adding the source model to the template name (for example, <code>ICBM-NY_C3N-10mm</code> for the volumetric source model). The combination of the head model and source model is saved as a new file to allow the reuse of the BEM surfaces defined in the previous step with different source models.
 
 == Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
 
