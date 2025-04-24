@@ -21,9 +21,9 @@ This MRI structure is combined with the tissue probability maps of the template,
 <em>Main article: [[Generation of the binary tissue masks]]</em>
 
 This code uses the MRI-like object generated in step 1 and generates binary masks for the different tissues of interest:
-* _brain_, the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the ''inner skull'' boundary in the 3-layer BEM model.
-* _skull_, the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the ''outter skull'' boundary in the 3-layer BEM model.
-* _scalp_, the union of all tissues in the TPM. The outer boundary of this mask defines the ''scalp'' boundary in the 3-layer BEM model.
+* _brain_, the union of gray matter, white matter, and cerebrospinal fluid. The outer boundary of this mask defines the _inner skull_ boundary in the 3-layer BEM model.
+* _skull_, the union of the brain (as defined above) and the bone in the cranium. The outer boundary of this mask defines the _outter skull_ boundary in the 3-layer BEM model.
+* _scalp_, the union of all tissues in the TPM. The outer boundary of this mask defines the _scalp_ boundary in the 3-layer BEM model.
 
 The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the _[[anatomy|The anatomy file]]_ file with labels "Brain SPM", "Skull SPM" and "Scalp".
 
@@ -68,6 +68,7 @@ As mentioned when talking about the electrode model, electrode definitions are p
 This code provides an interactive tool, originally designed for the MEEG analysis repository, to manually modify the transformation between the head and electrode models. This allows for a precise positioning of the electrodes in the template head, which accounts, among other things, for differences in criteria between laboratories when placing the electrode cap. On the other hand, this is a manual tool, and therefore the result is subjective, and difficult to replicate exactly. Nevertheless, the transformation between coordinate frames is stored in the [[sensor definition|The sensor definition]] file, and can be imported to other files (allowing, for example, to use exactly the same transformation in two head models built using the same template head but different source models).
 
 # Calculation of the total forward solution (lead field) (s7)
+<em>Main article: [[Calculation of the lead field]]</em>
 
 XX
 
