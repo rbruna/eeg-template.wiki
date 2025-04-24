@@ -72,7 +72,7 @@ This code provides an interactive tool, originally designed for the MEEG analysi
 XX
 
 # References
-<a name="ref-1">[1]</a>: Huang, Parra & Haufe 2016 NeuroImage 140:150 DOI: [[10.1016/j.neuroimage.2015.12.019|https://doi.org/10.1016/j.neuroimage.2015.12.019]]  
-<a name="ref-2">[2]</a>: Ashburner & Friston 2005 NeuroImage 26:839 DOI: [[10.1016/j.neuroimage.2005.02.018|https://doi.org/10.1016/j.neuroimage.2005.02.018]]  
-<a name="ref-3">[3]</a>: Gramfort, Papadopoulo, Olivi & Clerc 2010 BioMedical Engineering OnLine 45:9 DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]]  
-<a name="ref-4">[4]</a>: Fang & Boas 2009 Proceedings of the 2009 IEEE International Symposium on Biomedical Imaging 2009:1142 DOI: [[10.1109/ISBI.2009.5193259|https://doi.org/10.1109/ISBI.2009.5193259]]
+<a name="ref-1"><sup>[1]</sup></a>: Huang, Parra & Haufe 2016 NeuroImage 140:150 DOI: [[10.1016/j.neuroimage.2015.12.019|https://doi.org/10.1016/j.neuroimage.2015.12.019]]  
+<a name="ref-2"><sup>[2]</sup></a>: Ashburner & Friston 2005 NeuroImage 26:839 DOI: [[10.1016/j.neuroimage.2005.02.018|https://doi.org/10.1016/j.neuroimage.2005.02.018]]  
+<a name="ref-3"><sup>[3]</sup></a>: Gramfort, Papadopoulo, Olivi & Clerc 2010 BioMedical Engineering OnLine 45:9 DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]]  
+<a name="ref-4"><sup>[4]</sup></a>: Fang & Boas 2009 Proceedings of the 2009 IEEE International Symposium on Biomedical Imaging 2009:1142 DOI: [[10.1109/ISBI.2009.5193259|https://doi.org/10.1109/ISBI.2009.5193259]]
