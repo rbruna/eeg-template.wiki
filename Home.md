@@ -75,5 +75,5 @@ XX
 # References
 <sup><a name="ref-1">[1]</a></sup>: Huang, Parra & Haufe 2016 _NeuroImage_ 140:150. DOI: [[10.1016/j.neuroimage.2015.12.019|https://doi.org/10.1016/j.neuroimage.2015.12.019]].  
 <sup><a name="ref-2">[2]</a></sup>: Ashburner & Friston 2005 _NeuroImage_ 26:839. DOI: [[10.1016/j.neuroimage.2005.02.018|https://doi.org/10.1016/j.neuroimage.2005.02.018]].  
-<sup><a name="ref-3">[3]</a></sup>: Gramfort, Papadopoulo, Olivi & Clerc 2010 _BioMedical Engineering OnLine_ 45:9 DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]].  
+<sup><a name="ref-3">[3]</a></sup>: Gramfort, Papadopoulo, Olivi & Clerc 2010 _BioMedical Engineering OnLine_ 45:9. DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]].  
 <sup><a name="ref-4">[4]</a></sup>: Fang & Boas 2009 _Proceedings of the 2009 IEEE International Symposium on Biomedical Imaging_ 2009:1142. DOI: [[10.1109/ISBI.2009.5193259|https://doi.org/10.1109/ISBI.2009.5193259]].
