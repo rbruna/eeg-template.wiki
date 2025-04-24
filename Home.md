@@ -6,7 +6,7 @@ This repository includes a folder for the code (`script/`) and a folder for the 
 
 The EEG template generation is based on the New York Head ([ICBM-NY](https://www.parralab.org/nyhead/), see <sup>[[1]](#ref-1 "Huang, Parra & Haufe 2016 NeuroImage 140:150")</sup>), a tissue probability map (TPM) based on the ICBM 152 template, but extended to cover the jaw and neck. The TPM is provided in NIfTI format (`template/tpm/ICBM-NY_TPM.nii.gz`) compatible with [SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) segmentation tool (unified segmentation <sup>[[2]](#ref-2 "Ashburner & Friston 2005 NeuroImage 26:839")</sup>).
 
-This TPM is used to generate a three-layer (using the inner skull, outer skull, and scalp as boundaries) head model. This head model is combined with a MNI-based source model and a standard or custom electrode definition (sensor model). The head model, source model, and sensor model are combined into the templat elead field using a symmetric BEM by means of [OpenMEEG](https://openmeeg.github.io/) software <sup>[[3]](#ref-3 "Gramfort et al. 2010 BioMedical Engineering OnLine 45:9")</sup>.
+This TPM is used to generate a three-layer (using the inner skull, outer skull, and scalp as boundaries) head model. This head model is combined with a MNI-based source model and a standard or custom electrode definition (sensor model). The head model, source model, and sensor model are combined into the template lead field using a symmetric BEM by means of [OpenMEEG](https://openmeeg.github.io/) software <sup>[[3]](#ref-3 "Gramfort et al. 2010 BioMedical Engineering OnLine 45:9")</sup>.
 
 The output of all the subsequent steps is stored in the `template/` folder.
 
