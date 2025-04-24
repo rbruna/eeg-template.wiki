@@ -4,7 +4,7 @@ As in the MEEG analysis repository, the code is divided in steps. The generation
 
 This repository includes a folder for the code (`script/`) and a folder for the template data (`template/`, which serves a similar purpose to the `data/` folder in the MEEG preprocessing repository).
 
-The EEG template generation is based on the New York Head ([ICBM-NY](https://www.parralab.org/nyhead/), see <sup>[[1]](#ref-1 "Huang, Parra & Haufe 2016 NeuroImage 140:150")</sup>), a tissue probability map (TPM) based on the ICBM 152 template, but extended to cover the jaw and neck. The TPM is provided in NIfTI format (`template/tpm/ICBM-NY_TPM.nii.gz`) compatible with [SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) segmentation tool (unified segmentation <sup>[[2]](#ref-2 "Ashburner & Friston 2005 Neuroimage 26:839")</sup>).
+The EEG template generation is based on the New York Head ([ICBM-NY](https://www.parralab.org/nyhead/), see <sup>[[1]](#ref-1 "Huang, Parra & Haufe 2016 NeuroImage 140:150")</sup>), a tissue probability map (TPM) based on the ICBM 152 template, but extended to cover the jaw and neck. The TPM is provided in NIfTI format (`template/tpm/ICBM-NY_TPM.nii.gz`) compatible with [SPM12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) segmentation tool (unified segmentation <sup>[[2]](#ref-2 "Ashburner & Friston 2005 NeuroImage 26:839")</sup>).
 
 This TPM is used to generate a three-layer (using the inner skull, outer skull, and scalp as boundaries) head model. This head model is combined with a MNI-based source model and a standard or custom electrode definition (sensor model). The head model, source model, and sensor model are combined into the templat elead field using a symmetric BEM by means of [OpenMEEG](https://openmeeg.github.io/) software <sup>[[3]](#ref-3 "Gramfort et al. 2010 BioMedical Engineering OnLine 45:9")</sup>.
 
@@ -73,6 +73,6 @@ XX
 
 # References
 <a name="ref-1">[1]</a>: Huang, Parra & Haufe 2016 NeuroImage 140:150 DOI: [[10.1016/j.neuroimage.2015.12.019|https://doi.org/10.1016/j.neuroimage.2015.12.019]]  
-<a name="ref-2">[2]</a>: Ashburner & Friston 2005 Neuroimage 26:839 DOI: [[10.1016/j.neuroimage.2005.02.018|https://doi.org/10.1016/j.neuroimage.2005.02.018]]  
+<a name="ref-2">[2]</a>: Ashburner & Friston 2005 NeuroImage 26:839 DOI: [[10.1016/j.neuroimage.2005.02.018|https://doi.org/10.1016/j.neuroimage.2005.02.018]]  
 <a name="ref-3">[3]</a>: Gramfort, Papadopoulo, Olivi & Clerc 2010 BioMedical Engineering OnLine 45:9 DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]]  
 <a name="ref-4">[4]</a>: Fang & Boas 2009 Proceedings of the 2009 IEEE International Symposium on Biomedical Imaging 2009:1142 DOI: [[10.1109/ISBI.2009.5193259|https://doi.org/10.1109/ISBI.2009.5193259]]
