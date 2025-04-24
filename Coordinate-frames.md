@@ -51,7 +51,7 @@ The coordinate system is based in three (or ideally four) landmarks (fiducial po
 * The _left and right preauricular points_, located at each side of the head, in the ear, just above each tragus.
 * Optionally, the _[inion](https://en.wikipedia.org/wiki/External_occipital_protuberance)_, located in the occipital protuberance.
 
-These three landmarks are stored in the <code>landmark.nm</code> field in the _[[anatomy|The anatomy file]]_ file as <code>nas</code> (nasion), <code>lpa</code> (left preauricular point), <code>rpa</code> (right preauricular point), and, optionally, <code>ini</code> (inion). The position of the landmarks is stored in units of voxeles.
+These three landmarks are stored in the <code>landmark.nm</code> field in the _[[anatomy|The anatomy file]]_ file as <code>nas</code> (nasion), <code>lpa</code> (left preauricular point), <code>rpa</code> (right preauricular point), and, optionally, <code>ini</code> (inion). The position of the landmarks is stored in units of voxels.
 
 The first three points (nasion and both preuricular points) allow for the definition of a 3D coordinate system, where the lateral axis is defined as the line joining the two preauricular points (increasing towards the right), the antero-posterior axis is defined as the direction that goes through the nasion, and intersect the lateral axis perpendicularly (increasing towards the front), and the inferio-superior axis is perpendicular to these two other axes (and increasing towards the top).
 
