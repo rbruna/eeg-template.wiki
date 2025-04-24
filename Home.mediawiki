@@ -11,7 +11,7 @@ The EEG template generation is based on the New York Head ([[ICBM-NY|https://www
 
 This TPM is used to generate a three-layer (using the inner skull, outer skull, and scalp as boundaries) head model. This head model is combined with a MNI-based source model and a standard or custom electrode definition (sensor model). The head model, source model, and sensor model are combined into the templat elead field using a symmetric BEM by means of [[OpenMEEG|https://openmeeg.github.io/]] sorftware <ref>Gramfort, Papadopoulo, Olivi & Clerc 2010 BioMedical Engineering OnLine 45:9 DOI: [[10.1186/1475-925X-9-45|https://doi.org/10.1186/1475-925X-9-45]]</ref>.
 
-The output of all the subsequent steps is stored in the template folder.
+The output of all the subsequent steps is stored in the <code>template/</code> folder.
 
 == Generation of the anatomy (MRI-like) file (s1) ==
 <em>Main article: [[Generation of the anatomy]]</em>
