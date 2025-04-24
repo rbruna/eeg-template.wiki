@@ -30,7 +30,7 @@ This code uses the MRI-like object generated in step 1 and generates binary mask
 
 The binary masks are generated from the tissue probability maps and the (pseudo-)anatomical image, and stored in the [[The anatomy file|<em>anatomy</em> file]] with labels "Brain SPM", "Skull SPM" and "Scalp".
 
-== Definition of the boundary surfaces and adaptation of the source model (s4) ==
+== Definition of the head and source models (s4) ==
 
 Once the binary masks are generated, it is possible to use them to generate surface meshes demarcating thei boundaries between tissues. These meshes can then be used to solve a BEM forward model (see step 5 below), tipically with 1 (namely single-shell), 3, or 4 homogeneous compartments.
 
@@ -39,7 +39,7 @@ Once the binary masks are generated, it is possible to use them to generate surf
 
 For the creation of the template EEG lead field at hand, we use a 3-layer BEM, with compartments brain (bounded by the dura, or ''inner skull'' surface), skull (the cranium, from the dural surface to the cranium-soft tissue interface, or ''outer skull'' surface), and scalp (the soft tissue external to the cranium, bounded by the skin-air interface, or ''scalp'' surface). It is easy to observe that these three surfaces are the boundaries of the three binary tissue masks defined in the previous step.
 
-XX
+The definition of the surfaces is based on the [[iso2mesh|https://iso2mesh.sourceforge.net/cgi-bin/index.cgi]] toolbox <ref>Fang & Boas 2009 Proceedings of the 2009 IEEE International Symposium on Biomedical Imaging 2009:1142 DOI: [[10.1109/ISBI.2009.5193259|https://doi.org/10.1109/ISBI.2009.5193259]]</ref>. The code is similar to that on the MEEG analysis repository, but using higher definition meshes for the surfaces, with 3000 vertices for the ''inner skull'' surface, 5000 vertices for the ''outer skull'' surface, and 3000 vertices for the ''scalp'' surface. These surface meshes are stored in the [[The anatomy file|<em>anatomy</em> file]] in <code>template/anatomy/</code>.
 
 === Adaptation of the source model ===
 <em>Main article: [[Adaptation of the source model]]</em>
