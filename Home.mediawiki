@@ -52,7 +52,7 @@ In this step, the selected source model is transformed from MNI space into templ
 
 In this step, we generate a sensor definition file that will be, in future steps, combined with the head model and the source model. The code reads an electrode definition (either a standard sensor definition included with FieldTrip, an <code>*.elc</code> file, or a [[The sensor metadata file|sensor metadata file]]) and generates a [[The sensor definition|sensor definition]] file for each of the [[The anatomy file|<em>anatomy</em> files]] in the <code>template/headmodel</code> folder. The result is stored in <code>template/sens/</code>, with a file named after the head template, source model, and electrode defintion used (for example, <code>ICBM-NY_C3N-10mm_eeg1005</code> for the volumetric source model using the 5% system (10-05) for electrode placement).
 
-This file stores the position of the electrodes (and, in MEG data, gradiometers) in an arbitrary [[Coordinate frames|coordinate frame]] (which can or cannot be Neuromag coordinates). This electrode definion will, in a later step (step 6), realigned to match the related head model definition in the [[The anatomy file|<em>anatomy</em> file]].
+This file stores the position of the electrodes in an arbitrary [[Coordinate frames|coordinate frame]] (which can or cannot be Neuromag coordinates). This electrode definion will be, in a later step (step 6), realigned to match the related head definition (the ''scalp'' surface) in the [[The anatomy file|<em>anatomy</em> file]].
 
 == Calculation of the BEM solution (source-to-head forward solution) using OpenMEEG (s5) ==
 <em>Main article: [[Calculation of the BEM solution]]</em>
