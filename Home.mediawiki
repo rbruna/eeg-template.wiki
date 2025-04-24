@@ -44,13 +44,16 @@ The definition of the surfaces is based on the [[iso2mesh|https://iso2mesh.sourc
 === Adaptation of the source model ===
 <em>Main article: [[Adaptation of the source model]]</em>
 
-Although it is possible to generate a source model ex profeso for the BEM head model defined in the previous step, in this code we opted to use a standard source grid defined in MNI space. We provide two grids, which are defined in detail in the main article, but briefly, consist of i) one volumetric grid, with 2459 sources organized an homogeneous grid with a spacing of 1 cm, and named <code>C3N-10mm</code>, and ii) a surface grid, generated from the FreeSurfer segmentation of the MNI single subject brain, with 8000 sources per hemisphere, and named <code>MNI-surface</code>. Both source models are located in <code>template/grid/</code>.
+Although it is possible to generate a source model ex profeso for the BEM head model defined in the previous step, in this code we opted to use a standard source grid defined in MNI space. We provide two grids, which are defined in detail in the [[Adaptation of the source model|main article]], but briefly, consist of i) one volumetric grid, with 2459 sources organized an homogeneous grid with a spacing of 1 cm, and named <code>C3N-10mm</code>, and ii) a surface grid, generated from the FreeSurfer segmentation of the MNI single subject brain, with 8000 sources per hemisphere, and named <code>MNI-surface</code>. Both source models are located in <code>template/grid/</code>.
 
 In this step, the selected source model is transformed from MNI space into template space using the corresponding transformation matrix in the [[The anatomy file|<em>anatomy</em> file]] (<code>mni2nat</code>, see [[coordinate frames]]), guaranteeing the sources to be contained in the inner compartment (brain). The new ''anatomy'' file is stored in <code>template/headmodel</code>, adding the source model to the template name (for example, <code>ICBM-NY_C3N-10mm</code> for the volumetric source model). The combination of the head model and source model is saved as a new file to allow the reuse of the BEM surfaces defined in the previous step with different source models.
 
-== Calculation of the BEM solver (source-to-head forward solution) using OpenMEEG (s5) ==
+== Calculation of the BEM solution (source-to-head forward solution) using OpenMEEG (s5) ==
+<em>Main article: [[Calculation of the BEM solution]]</em>
 
-XX
+The BEM solution for the forward model (the lead field) can be divided into three parts: i) the solution for the head, defining how the potential propagates throught the different compartments and boundaries; ii) the solution for the sources, defining how the activity (primary current) of the sources affects the potential in the head; and iii) the sensor solution, defining how the potential in the head is measured by the sensors. These three parts are calculated separately, as detailed in the [[Calculation of the BEM solution|main article]], and then combined.
+
+In this step, the code uses OpenMEEG to solve the first two problems (the head and source solutions) and combines them. The resulting BEM solution is stored as <code>headmodel</code> in the [[The anatomy file|<em>anatomy</em> file]] in <code>template/headmodel/</code>. These two matrices are calculated and combined without the addition of the electrode definition to allow the reuse of the calculations with different electrode systems, which usually vary on the number and position of the electrodes.
 
 == Realignment of the electrode definition and the head model (s6) ==
 
